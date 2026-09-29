@@ -1,252 +1,270 @@
-<!-- ============================================================
-     MAHESWARAN M — GitHub Profile README
-     ============================================================ -->
-
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=180&section=header&text=Maheswaran%20M&fontSize=52&fontAlignY=38&fontColor=58a6ff&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20React%20%E2%80%A2%20FastAPI%20%E2%80%A2%20MySQL&descSize=16&descAlignY=58&descColor=8b949e" width="100%"/>
+# Maheswaran M
 
-<!-- TYPING SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=Building+scalable+full-stack+applications;React+%7C+FastAPI+%7C+MySQL+%7C+Next.js;30%25+backend+performance+boost+%E2%80%94+proven+in+production;Open+to+Full+Stack+%26+Backend+opportunities" alt="Typing SVG" />
+**Full Stack Engineer · React / Next.js · Python / FastAPI · AWS**
 
-<br/>
-
-<!-- STATUS BADGES -->
-[![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-Full%20Stack%20%7C%20Backend-161b22?style=flat-square&labelColor=161b22&color=3fb950)](mailto:maheswaran2527@gmail.com)
-[![Location](https://img.shields.io/badge/📍-Tamil%20Nadu%2C%20India-161b22?style=flat-square)](https://github.com/Maheszzz)
-[![Experience](https://img.shields.io/badge/💼-2%20Internships-161b22?style=flat-square)](https://github.com/Maheszzz)
-[![CGPA](https://img.shields.io/badge/🎓-B.E.%20CSE%20%7C%20CGPA%207.5-161b22?style=flat-square)](https://github.com/Maheszzz)
+*I build and ship complete production systems — from UI to database to deployment.*
 
 <br/>
 
-<!-- PROFILE METRICS -->
-[![GitHub Followers](https://img.shields.io/github/followers/maheszzz?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22&color=58a6ff&label=Followers)](https://github.com/Maheszzz)
-[![GitHub Stars](https://img.shields.io/github/stars/maheszzz?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22&color=f0883e&label=Stars)](https://github.com/Maheszzz)
-[![Profile Views](https://komarev.com/ghpvc/?username=maheszzz&style=for-the-badge&color=bc8cff&labelColor=161b22&label=Profile+Views)](https://github.com/Maheszzz)
+<a href="https://www.linkedin.com/in/mahes27/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/Maheszzz"><img src="https://img.shields.io/badge/GitHub-Maheszzz-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://leetcode.com/Mahes-M"><img src="https://img.shields.io/badge/LeetCode-Mahes--M-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://hackerrank.com/Mahes-M"><img src="https://img.shields.io/badge/HackerRank-Mahes--M-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+
+<br/><br/>
+
+![Location](https://img.shields.io/badge/📍_Bengaluru,_India-1f2937?style=flat-square)
+![Role](https://img.shields.io/badge/💼_Associate_Frontend_Developer-1f2937?style=flat-square)
+![Company](https://img.shields.io/badge/🏢_MakeMyStay_Realty-1f2937?style=flat-square)
+![Education](https://img.shields.io/badge/🎓_B.E._CSE-1f2937?style=flat-square)
 
 </div>
 
+<br/>
+
 ---
 
-## 🧑‍💻 About Me
+## ⚡ At a Glance
 
-```js
-// maheswaran.config.js
+<table>
+<tr>
+<td width="50%" valign="top">
 
-const maheswaran = {
-  role        : "Full Stack Developer",
-  location    : "Tamil Nadu, India",
-  education   : "B.E. Computer Science Engineering — KIT-KCCIT (May 2025, CGPA: 7.5)",
+**🏗️ What I do**
 
-  currentRole : {
-    title     : "Frontend Developer Intern",
-    company   : "Ubiquitous Infinity Network Pvt. Ltd.",
-    period    : "Jan 2025 – Present",
-    stack     : ["React.js", "Next.js", "Tailwind CSS"],
-  },
+I own features end to end: React/Next.js interfaces, FastAPI services, MySQL schemas, AWS deployments and production debugging.
 
-  techStack   : {
-    frontend  : ["React.js", "Next.js", "JavaScript", "Tailwind CSS", "HTML5", "CSS3"],
-    backend   : ["FastAPI", "Python", "Node.js", "RESTful APIs", "OAuth2", "JWT"],
-    database  : ["MySQL", "MongoDB", "PostgreSQL", "SQLModel", "SQLAlchemy"],
-    devOps    : ["AWS EC2", "AWS S3", "Netlify", "Vercel", "PythonAnywhere"],
-    tools     : ["Git", "GitHub", "Postman", "VS Code"],
-  },
+</td>
+<td width="50%" valign="top">
 
-  highlights  : {
-    performanceGain : "30% backend boost @ Gateway Software Solutions",
-    components      : "10+ production-ready UI components shipped",
-    internships     : 2,
-  },
+**🎯 What I'm known for**
 
-  openTo      : ["Full Stack Developer", "Backend Dev", "React Projects", "Freelance"],
-  contact     : "maheswaran2527@gmail.com",
-};
+Turning messy business workflows — CRM, leads, payments, listings — into reliable, maintainable software.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🚀 Currently**
+
+Building and maintaining a production real-estate platform covering PG, rentals, buying and plots.
+
+</td>
+<td valign="top">
+
+**📈 Also worked on**
+
+A Flutter app serving **100K+ customers**, plus a React/Next.js admin portal, Kubernetes and CI/CD pipelines.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧭 How I Ship
+
+```mermaid
+flowchart LR
+    A[React / Next.js<br/>TypeScript] --> B[REST APIs<br/>FastAPI · Python]
+    B --> C[(MySQL · PostgreSQL<br/>MongoDB)]
+    B --> D[Integrations<br/>Razorpay · Housing.com · 99acres]
+    B --> E[AWS<br/>EC2 · S3 · Nginx · SSL]
+    E --> F[CI/CD<br/>Docker · GitHub Actions]
+    F --> G((Production))
 ```
-
----
-
-## 💼 Professional Experience
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🟢 Current · Frontend Developer Intern
-**Ubiquitous Infinity Network Pvt. Ltd.**
-`Jan 2025 – Present`
-
-- Built responsive, API-integrated web apps with **React.js**, **Next.js**, and **Tailwind CSS**
-- Delivered user-centric UI components within Agile sprint cycles
-- Created production-ready, interactive interfaces from Figma designs
-
-</td>
-<td width="50%" valign="top">
-
-### ✅ Full Stack Development Intern
-**Gateway Software Solutions**
-`Dec 2023 – Mar 2024`
-
-- Shipped **10+ responsive UI components** using React.js & Tailwind CSS
-- Achieved **30% backend performance improvement** via FastAPI + MySQL query optimization
-- Collaborated across Agile teams to build scalable web application features
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📋 College Pass System — QR Verification
-> Automated student OD workflow with secure QR validation
-
-**Tech Stack:** `React.js` `Node.js` `MongoDB` `JavaScript` `CSS`
-
-**Key Features:**
-- ⚡ Automated OD request flow with QR-based verification
-- 💬 Real-time chat with push notifications (student ↔ faculty)
-- 📢 Centralized college announcements feed
-- 🔐 Authentication + real-time status tracking
-
-[![View Repo](https://img.shields.io/badge/View%20Repo-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/Maheszzz)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍔 Food Base Management — RESTful API
-> Complete backend system for food ordering & revenue tracking
-
-**Tech Stack:** `Python` `FastAPI` `MySQL` `SQLModel` `Pydantic`
-
-**Key Features:**
-- 🔐 Secure endpoints — OAuth2 + HTTP Basic Authentication
-- 📊 Dynamic menu management & revenue report generation
-- ⚙️ Optimized SQL queries with SQLModel + SQLAlchemy
-- 🧩 Modular Pydantic model architecture
-
-[![View Repo](https://img.shields.io/badge/View%20Repo-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/Maheszzz)
-[![API Docs](https://img.shields.io/badge/API%20Docs-009688?style=flat-square&logo=fastapi&logoColor=white)](https://github.com/Maheszzz)
-
-</td>
-</tr>
-</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-### Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-### Databases & ORMs
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS%20EC2%2FS3-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<table>
+<tr>
+<td width="140"><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>Mobile</b></td>
+<td>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>Cloud & DevOps</b></td>
+<td>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats
+## 🏗️ Featured Project
+
+### 🏠 MakeMyStay Realty — Production Real-Estate Platform
+
+`React.js` `Next.js` `TypeScript` `FastAPI` `Python` `MySQL` `AWS`
+
+A full platform for **PG listings, rentals, property buying and plots**, built from the ground up and running in production.
+
+| Area | What was built |
+| :-- | :-- |
+| **Frontend** | Reusable components, responsive UI, dashboards, dynamic routing, filtering and pagination |
+| **Backend** | FastAPI + SQLAlchemy services with CRUD, authentication, validation, middleware and error handling |
+| **CRM** | Lead ingestion, contact management, deduplication, lead assignment, employee hierarchy and performance tracking |
+| **Integrations** | Housing.com, 99acres (XML + webhooks) and Razorpay payments |
+| **SEO** | Canonical URLs, JSON-LD, XML sitemaps, programmatic landing pages, Next.js caching and revalidation |
+| **Infrastructure** | AWS EC2 and S3, Nginx, SSL/TLS, PM2, Uvicorn, Docker, CI/CD |
+
+---
+
+## 💼 Experience
+
+<details open>
+<summary><b>Associate Frontend Developer · MakeMyStay Realty</b> &nbsp;·&nbsp; <i>Mar 2026 – Present</i></summary>
+
+<br/>
+
+- Built and deployed a production real-estate platform covering PG, rentals, buying and plots
+- Developed scalable **React.js / Next.js / TypeScript** frontends with reusable components and API-driven workflows
+- Built backend services in **Python, FastAPI and SQLAlchemy** with auth, validation and error handling
+- Designed CRM, lead-management and employee-performance workflows
+- Integrated **Housing.com, 99acres and Razorpay** via REST, XML and webhooks
+- Implemented SEO infrastructure and Next.js caching/revalidation for production content updates
+- Managed **AWS EC2/S3, Nginx, SSL/TLS, PM2 and Uvicorn** deployments
+- Diagnosed production issues across frontend, backend, database, caching, APIs and infrastructure
+
+</details>
+
+<details>
+<summary><b>Software / Full Stack Developer Intern · Percyben (OPC) Pvt. Ltd.</b> &nbsp;·&nbsp; <i>Sep 2025 – Jan 2026</i></summary>
+
+<br/>
+
+- Contributed to a production **Flutter app serving 100K+ customers**
+- Worked on a **React.js / Next.js** administration portal
+- Integrated frontends with REST APIs and aligned API contracts with backend engineers
+- Worked with **Kubernetes**, **Terraform** and **CI/CD** pipelines for build and deployment automation
+
+</details>
+
+<details>
+<summary><b>Full Stack Development Intern · Gateway Software Solutions</b> &nbsp;·&nbsp; <i>Jun 2023</i></summary>
+
+<br/>
+
+- 20-day internship covering **React.js, Tailwind CSS, FastAPI, MySQL** and REST APIs
+- Built responsive interfaces and practiced frontend, API, database integration and debugging
+
+</details>
+
+---
+
+## 📦 More Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🍔 Food Base Management System
+`Python` `FastAPI` `MySQL` `SQLAlchemy` `Pydantic`
+
+REST API for food-truck operations: menu management, customer orders, authentication and revenue reporting.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 College Pass System
+`JavaScript` `HTML` `CSS` `MongoDB`
+
+QR-based out-pass and OD management with request tracking, faculty communication, push notifications and announcements.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 Education & Certifications
+
+**B.E. Computer Science and Engineering** — Kalaignar Karunanidhi Institute of Technology · May 2025 · CGPA 7.5 / 10
+
+<table>
+<tr>
+<td>☁️ AWS Cloud Learning & Certifications</td>
+<td>🧠 Applied AI with DeepLearning — IBM</td>
+</tr>
+<tr>
+<td>🌐 Bits and Bytes of Computer Networking — Google</td>
+<td>🟨 JavaScript Specialist — HackerRank</td>
+</tr>
+<tr>
+<td>🐍 Intro to Programming Using Python — Infosys Springboard</td>
+<td>📊 Data Science Course — Besant Technologies</td>
+</tr>
+</table>
+
+---
+
+## 🎯 Currently Focused On
+
+`System Design` · `Production Engineering` · `AWS` · `Kubernetes` · `Terraform` · `CI/CD` · `Next.js` · `FastAPI`
+
+---
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=maheszzz&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheszzz&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+### Building products. Solving problems. Shipping to production. 🚀
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=maheszzz&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=3fb950&point=58a6ff" />
-
-</div>
-
----
-
-## 🏆 Key Strengths
-
-| Strength | Detail |
-|---|---|
-| 🔁 **Full Stack Capability** | End-to-end delivery — React.js frontend to FastAPI/MySQL backend |
-| ⚡ **Performance Optimization** | 30% backend improvement proven at Gateway Software Solutions |
-| 🔐 **Security Mindset** | JWT, OAuth2, HTTP Auth, secure API design patterns |
-| 📱 **Responsive Design** | Mobile-first, cross-browser compatible UI/UX with Tailwind CSS |
-| ☁️ **Cloud Deployment** | AWS EC2/S3, Netlify, Vercel, PythonAnywhere |
-| 🏗️ **Database Architecture** | Modular design with SQLModel, SQLAlchemy, and Pydantic models |
-
----
-
-## 📜 Certifications & Learning
-
-- 🐍 **Python Foundation** — Infosys Springboard
-- ⚡ **FastAPI & REST APIs** — Hands-on via production internship projects
-- ☁️ **AWS Basics** — EC2, S3 deployment and configuration
-- 🧩 **System Design** — MVC Architecture, Routing, Session Management, DB Design
-- 💡 **LeetCode** — Active problem solver focused on DSA
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-maheswaran2527%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maheswaran2527@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahes--M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Mahes-M)
-[![GitHub](https://img.shields.io/badge/GitHub-Maheszzz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheszzz)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Mahes--M-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/Mahes-M)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Mahes--M-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/Mahes-M)
-[![Phone](https://img.shields.io/badge/Phone-%2B91%2097903%2041157-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919790341157)
-
-</div>
-
----
-
-## 🟢 Open for Opportunities
-
-```
-Currently seeking:
-
-  ✅  Full Stack Developer roles (React + FastAPI / Node.js)
-  ✅  Backend development opportunities
-  ✅  React.js front-end positions
-  ✅  Contract / Freelance full stack projects
-  ✅  Remote • Hybrid • On-site
-
-  → Get in touch: maheswaran2527@gmail.com
-```
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=100&section=footer&fontColor=58a6ff" width="100%"/>
-
-**⭐ If my work helps you, consider leaving a star on my repos!**
-
-*Built with precision · [github.com/Maheszzz](https://github.com/Maheszzz)*
+<a href="https://www.linkedin.com/in/mahes27/"><img src="https://img.shields.io/badge/Let's_work_together-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
