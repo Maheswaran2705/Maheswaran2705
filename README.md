@@ -1,232 +1,178 @@
+<!-- ============================== HEADER ============================== -->
 <div align="center">
 
-# Maheswaran M
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=180&section=header&text=Maheswaran%20M&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Engineer%20%E2%80%A2%20UI%20%E2%86%92%20API%20%E2%86%92%20DB%20%E2%86%92%20Cloud&descAlignY=58&descSize=16" width="100%"/>
 
-**Full Stack Engineer · React / Next.js · Python / FastAPI · AWS**
-
-*I build and ship complete production systems — from UI to database to deployment.*
+<a href="https://github.com/Maheswaran2705">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=I+ship+complete+products%2C+not+just+screens.;React+%2F+Next.js+%E2%86%92+FastAPI+%E2%86%92+MySQL+%E2%86%92+AWS;Messy+business+workflows+%E2%86%92+clean+software.;Currently+running+a+real-estate+platform+in+prod." alt="Typing intro"/>
+</a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/mahes27/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Maheszzz"><img src="https://img.shields.io/badge/GitHub-Maheszzz-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/Mahes-M"><img src="https://img.shields.io/badge/LeetCode-Mahes--M-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://hackerrank.com/Mahes-M"><img src="https://img.shields.io/badge/HackerRank-Mahes--M-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
-
-<br/><br/>
-
-![Location](https://img.shields.io/badge/📍_Bengaluru,_India-1f2937?style=flat-square)
-![Role](https://img.shields.io/badge/💼_Associate_Frontend_Developer-1f2937?style=flat-square)
-![Company](https://img.shields.io/badge/🏢_MakeMyStay_Realty-1f2937?style=flat-square)
-![Education](https://img.shields.io/badge/🎓_B.E._CSE-1f2937?style=flat-square)
+<a href="https://www.linkedin.com/in/mahes27/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://leetcode.com/Mahes-M"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
+<a href="https://hackerrank.com/Mahes-M"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black"/></a>
+<img src="https://img.shields.io/badge/📍_Bengaluru,_India-0f172a?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=Maheswaran2705&style=flat-square&color=0ea5e9&label=profile+views"/>
 
 </div>
 
-<br/>
-
 ---
 
-## ⚡ At a Glance
+## `$ whoami`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🏗️ What I do**
-
-I own features end to end: React/Next.js interfaces, FastAPI services, MySQL schemas, AWS deployments and production debugging.
-
-</td>
-<td width="50%" valign="top">
-
-**🎯 What I'm known for**
-
-Turning messy business workflows — CRM, leads, payments, listings — into reliable, maintainable software.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**🚀 Currently**
-
-Building and maintaining a production real-estate platform covering PG, rentals, buying and plots.
-
-</td>
-<td valign="top">
-
-**📈 Also worked on**
-
-A Flutter app serving **100K+ customers**, plus a React/Next.js admin portal, Kubernetes and CI/CD pipelines.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧭 How I Ship
-
-```mermaid
-flowchart LR
-    A[React / Next.js<br/>TypeScript] --> B[REST APIs<br/>FastAPI · Python]
-    B --> C[(MySQL · PostgreSQL<br/>MongoDB)]
-    B --> D[Integrations<br/>Razorpay · Housing.com · 99acres]
-    B --> E[AWS<br/>EC2 · S3 · Nginx · SSL]
-    E --> F[CI/CD<br/>Docker · GitHub Actions]
-    F --> G((Production))
+```yaml
+name:        Maheswaran M
+role:        Associate Frontend Developer @ MakeMyStay Realty   # but I own the whole stack
+based_in:    Bengaluru, India
+ships:       [ React/Next.js UIs, FastAPI services, MySQL schemas, AWS deployments ]
+known_for:   turning CRM, leads, payments & listings into software that doesn't break
+in_prod:     a real-estate platform — PG · rentals · buying · plots
+previously:  a Flutter app used by 100K+ customers
+learning:    [ system design, Kubernetes, Terraform, production engineering ]
+ask_me:      "why is this page slow?" — I'll trace it from the browser to the database
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## 🧭 The path a request takes through my code
+
+```mermaid
+flowchart LR
+    U([👤 User]):::user --> FE[React · Next.js<br/>TypeScript · Tailwind]:::fe
+    FE -->|REST| API[FastAPI · Python<br/>SQLAlchemy · Pydantic]:::be
+    API --> DB[(MySQL · PostgreSQL<br/>MongoDB)]:::db
+    API <-->|XML · Webhooks| INT[Razorpay · Housing.com<br/>99acres]:::int
+    API --> INF[AWS EC2 · S3<br/>Nginx · SSL · PM2]:::cloud
+    INF --> CI[Docker · GitHub Actions<br/>K8s · Terraform]:::cloud
+    CI --> P((🚀 Production)):::prod
+
+    classDef user fill:#0f172a,stroke:#38bdf8,color:#e2e8f0
+    classDef fe fill:#0c4a6e,stroke:#38bdf8,color:#e0f2fe
+    classDef be fill:#064e3b,stroke:#34d399,color:#d1fae5
+    classDef db fill:#3b0764,stroke:#c084fc,color:#f3e8ff
+    classDef int fill:#7c2d12,stroke:#fb923c,color:#ffedd5
+    classDef cloud fill:#1e293b,stroke:#94a3b8,color:#f1f5f9
+    classDef prod fill:#0ea5e9,stroke:#0ea5e9,color:#0f172a
+```
+
+<sub>Every box above is something I've built, configured or debugged in a live system.</sub>
+
+---
+
+## 🛠️ Toolbox
 
 <table>
-<tr>
-<td width="140"><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td><b>Mobile</b></td>
-<td>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td><b>Databases</b></td>
-<td>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td><b>Cloud & DevOps</b></td>
-<td>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</td>
-</tr>
+<tr><td><b>Build</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&theme=dark"/></td></tr>
+<tr><td><b>Serve</b></td><td><img src="https://skillicons.dev/icons?i=py,fastapi,mysql,postgres,mongodb&theme=dark"/></td></tr>
+<tr><td><b>Ship</b></td><td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,nginx,linux,githubactions&theme=dark"/></td></tr>
+<tr><td><b>Also</b></td><td><img src="https://skillicons.dev/icons?i=flutter,dart,cpp,git,postman,vscode&theme=dark"/></td></tr>
 </table>
 
 ---
 
-## 🏗️ Featured Project
+## 🏠 Case Study — MakeMyStay Realty
 
-### 🏠 MakeMyStay Realty — Production Real-Estate Platform
+> **A production real-estate platform for PG listings, rentals, buying and plots, built from the ground up.**
 
-`React.js` `Next.js` `TypeScript` `FastAPI` `Python` `MySQL` `AWS`
+<table>
+<tr>
+<td width="33%" valign="top">
 
-A full platform for **PG listings, rentals, property buying and plots**, built from the ground up and running in production.
+**🧩 The problem**
 
-| Area | What was built |
+Leads arrived from many portals, duplicated across sources, with no clear owner. Listings had to rank on search while staying fresh.
+
+</td>
+<td width="33%" valign="top">
+
+**🔧 What I built**
+
+A Next.js frontend, a FastAPI backend, a CRM with lead dedup and assignment, portal and payment integrations, and SEO infrastructure.
+
+</td>
+<td width="33%" valign="top">
+
+**🚀 Where it runs**
+
+AWS EC2 + S3 behind Nginx with SSL, served by PM2 and Uvicorn, shipped through Docker and CI/CD.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🔍 Full breakdown</b></summary>
+<br/>
+
+| Layer | What was built |
 | :-- | :-- |
-| **Frontend** | Reusable components, responsive UI, dashboards, dynamic routing, filtering and pagination |
-| **Backend** | FastAPI + SQLAlchemy services with CRUD, authentication, validation, middleware and error handling |
-| **CRM** | Lead ingestion, contact management, deduplication, lead assignment, employee hierarchy and performance tracking |
-| **Integrations** | Housing.com, 99acres (XML + webhooks) and Razorpay payments |
-| **SEO** | Canonical URLs, JSON-LD, XML sitemaps, programmatic landing pages, Next.js caching and revalidation |
-| **Infrastructure** | AWS EC2 and S3, Nginx, SSL/TLS, PM2, Uvicorn, Docker, CI/CD |
+| **Frontend** | Reusable components, responsive dashboards, dynamic routing, filtering and pagination |
+| **Backend** | FastAPI + SQLAlchemy services: CRUD, auth, validation, middleware, error handling |
+| **CRM** | Lead ingestion, contact management, deduplication, assignment, employee hierarchy, performance tracking |
+| **Integrations** | Housing.com and 99acres (XML + webhooks), Razorpay payments |
+| **SEO** | Canonical URLs, JSON-LD, XML sitemaps, programmatic landing pages, Next.js caching + revalidation |
+| **Infra** | AWS EC2/S3, Nginx, SSL/TLS, PM2, Uvicorn, Docker, CI/CD |
 
----
-
-## 💼 Experience
-
-<details open>
-<summary><b>Associate Frontend Developer · MakeMyStay Realty</b> &nbsp;·&nbsp; <i>Mar 2026 – Present</i></summary>
-
-<br/>
-
-- Built and deployed a production real-estate platform covering PG, rentals, buying and plots
-- Developed scalable **React.js / Next.js / TypeScript** frontends with reusable components and API-driven workflows
-- Built backend services in **Python, FastAPI and SQLAlchemy** with auth, validation and error handling
-- Designed CRM, lead-management and employee-performance workflows
-- Integrated **Housing.com, 99acres and Razorpay** via REST, XML and webhooks
-- Implemented SEO infrastructure and Next.js caching/revalidation for production content updates
-- Managed **AWS EC2/S3, Nginx, SSL/TLS, PM2 and Uvicorn** deployments
-- Diagnosed production issues across frontend, backend, database, caching, APIs and infrastructure
-
-</details>
-
-<details>
-<summary><b>Software / Full Stack Developer Intern · Percyben (OPC) Pvt. Ltd.</b> &nbsp;·&nbsp; <i>Sep 2025 – Jan 2026</i></summary>
-
-<br/>
-
-- Contributed to a production **Flutter app serving 100K+ customers**
-- Worked on a **React.js / Next.js** administration portal
-- Integrated frontends with REST APIs and aligned API contracts with backend engineers
-- Worked with **Kubernetes**, **Terraform** and **CI/CD** pipelines for build and deployment automation
-
-</details>
-
-<details>
-<summary><b>Full Stack Development Intern · Gateway Software Solutions</b> &nbsp;·&nbsp; <i>Jun 2023</i></summary>
-
-<br/>
-
-- 20-day internship covering **React.js, Tailwind CSS, FastAPI, MySQL** and REST APIs
-- Built responsive interfaces and practiced frontend, API, database integration and debugging
+`React` `Next.js` `TypeScript` `FastAPI` `Python` `MySQL` `AWS`
 
 </details>
 
 ---
 
-## 📦 More Projects
+## 📜 Changelog (a.k.a. experience)
+
+```diff
++ v3.0  Mar 2026 → now     Associate Frontend Developer · MakeMyStay Realty
+        Own a production real-estate platform end to end: UI, APIs, CRM, integrations, SEO and AWS.
+        Debug live issues across frontend, backend, database, cache and infra.
+
++ v2.0  Sep 2025 → Jan 2026  Software / Full Stack Developer Intern · Percyben (OPC) Pvt. Ltd.
+        Contributed to a Flutter app serving 100K+ customers and a React/Next.js admin portal.
+        Worked with Kubernetes, Terraform and CI/CD pipelines.
+
++ v1.0  Jun 2023            Full Stack Development Intern · Gateway Software Solutions
+        First full-stack loop: React, Tailwind, FastAPI, MySQL and REST APIs.
+
+! v0.1  May 2025            B.E. Computer Science & Engineering · KIT (Kalaignar Karunanidhi Institute of Technology)
+```
+
+---
+
+## 🌐 Live Work
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🍔 Food Base Management System
-`Python` `FastAPI` `MySQL` `SQLAlchemy` `Pydantic`
+### 🏠 MakeMyStay Realty
+Production real-estate platform: PG, rentals, buying and plots.
 
-REST API for food-truck operations: menu management, customer orders, authentication and revenue reporting.
+`Next.js` `TypeScript` `FastAPI`
+
+<a href="https://github.com/Maheswaran2705/makemystay-froentend"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎓 College Pass System
-`JavaScript` `HTML` `CSS` `MongoDB`
+### 📣 ZenAlpha Media
+Site for a Chennai performance-marketing agency (Google Ads, Meta Ads, SEO).
 
-QR-based out-pass and OD management with request tracking, faculty communication, push notifications and announcements.
+`JavaScript` `Vercel`
+
+<a href="https://zen-alpha-media.vercel.app"><img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel"/></a>
+<a href="https://github.com/Maheswaran2705/zen-alpha-media"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
+
+</td>
+<td width="33%" valign="top">
+
+### 💜 Purplix
+Agency site for websites, apps, SEO/AEO and digital marketing.
+
+`TypeScript` `Vercel`
+
+<a href="https://purplix-site.vercel.app"><img src="https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel"/></a>
+<a href="https://github.com/Maheswaran2705/purplix-site"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/></a>
 
 </td>
 </tr>
@@ -234,37 +180,67 @@ QR-based out-pass and OD management with request tracking, faculty communication
 
 ---
 
-## 🎓 Education & Certifications
-
-**B.E. Computer Science and Engineering** — Kalaignar Karunanidhi Institute of Technology · May 2025 · CGPA 7.5 / 10
+## 🧪 Side Projects
 
 <table>
 <tr>
-<td>☁️ AWS Cloud Learning & Certifications</td>
-<td>🧠 Applied AI with DeepLearning — IBM</td>
-</tr>
-<tr>
-<td>🌐 Bits and Bytes of Computer Networking — Google</td>
-<td>🟨 JavaScript Specialist — HackerRank</td>
-</tr>
-<tr>
-<td>🐍 Intro to Programming Using Python — Infosys Springboard</td>
-<td>📊 Data Science Course — Besant Technologies</td>
+<td width="50%" valign="top">
+
+### 🍔 [Food Base Management](https://github.com/Maheswaran2705/Food_management)
+REST API for food-truck operations: menus, orders, auth and revenue reports.
+
+`FastAPI` `MySQL` `SQLAlchemy` `Pydantic`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 [College Pass System](https://github.com/Maheswaran2705/kit-outpass)
+QR-based out-pass and OD management with request tracking, faculty messaging and push notifications.
+
+`Node.js` `EJS` `MongoDB`
+
+</td>
 </tr>
 </table>
 
 ---
 
-## 🎯 Currently Focused On
+## 🧠 How I work
 
-`System Design` · `Production Engineering` · `AWS` · `Kubernetes` · `Terraform` · `CI/CD` · `Next.js` · `FastAPI`
+| | |
+| :-- | :-- |
+| **Ship, then sharpen** | A working feature in prod beats a perfect one in a branch. |
+| **Own the whole bug** | If it breaks, I follow it through every layer: browser, API, DB, cache, server. |
+| **Boring is a feature** | Clean schemas and predictable APIs outlive clever code. |
+| **Business first** | I learn the workflow (leads, payments, listings) before I write the code. |
+
+---
+
+## 📊 GitHub in numbers
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Maheswaran2705&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maheswaran2705&layout=compact&hide_border=true&theme=tokyonight&langs_count=6&exclude_repo=todo-flutter,calculator,finger-tap-game,resturant-menu"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=Maheswaran2705&theme=tokyonight&hide_border=true"/>
+<br/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Maheswaran2705&theme=tokyo-night&hide_border=true&area=true"/>
+</div>
+
+---
+
+## 🎖️ Certifications
+
+`☁️ AWS Cloud` · `🧠 Applied AI with Deep Learning — IBM` · `🌐 Computer Networking — Google` · `🟨 JavaScript — HackerRank` · `🐍 Python — Infosys Springboard` · `📊 Data Science — Besant Technologies`
 
 ---
 
 <div align="center">
 
-### Building products. Solving problems. Shipping to production. 🚀
+### Have a messy workflow that needs to become software? Let's talk.
 
-<a href="https://www.linkedin.com/in/mahes27/"><img src="https://img.shields.io/badge/Let's_work_together-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/mahes27/"><img src="https://img.shields.io/badge/Let's_build_something-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%"/>
 
 </div>
